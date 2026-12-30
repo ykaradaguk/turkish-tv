@@ -17,6 +17,8 @@ https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:-1 group-title="Main channels",Show TV
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+#EXTINF:-1 group-title="Main channels",Halk TV
+https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 #EXTINF:-1 group-title="TRT channels",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="TRT channels",TRT Haber
